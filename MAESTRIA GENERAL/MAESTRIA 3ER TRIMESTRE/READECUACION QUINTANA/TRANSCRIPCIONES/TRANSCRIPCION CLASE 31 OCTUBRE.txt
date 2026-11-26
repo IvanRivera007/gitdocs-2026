@@ -1,0 +1,175 @@
+Readecuación Estructural
+26 de julio de 2025
+
+273 días
+•32 visualizaciones•Aplicación de SharePoint•HD
+Transcripción. Use las teclas de dirección para desplazarse entre las entradas de transcripción. Seleccione una entrada para navegar por los medios hasta la hora de la entrada.
+
+
+Buscar
+
+El contenido generado por IA puede ser incorrecto
+
+Daniel Antonio Quintana Archila empezó la transcripción
+D
+
+Daniel Antonio Quintana Archila
+0 minutos 35 segundos0:35
+Daniel Antonio Quintana Archila 0 minutos 35 segundos
+Muy buena tarde jóvenes.
+Daniel Antonio Quintana Archila 0 minutos 38 segundos
+Wilmer, Guillermo Gabriela. Buenas tardes, joven.
+J
+
+Jossef Adolfo Guillermo Quijivix
+0 minutos 48 segundos0:48
+Jossef Adolfo Guillermo Quijivix 0 minutos 48 segundos
+En la tarde dije.
+P
+
+Perez Martinez Wilmer Ezequiel
+0 minutos 49 segundos0:49
+Perez Martinez Wilmer Ezequiel 0 minutos 49 segundos
+Buenas tardes, Inge.
+D
+
+Daniel Antonio Quintana Archila
+0 minutos 51 segundos0:51
+Daniel Antonio Quintana Archila 0 minutos 51 segundos
+Sí, sí, buena tarde vuelve. Buena tarde, vamos a.
+GD
+
+Gabriela Díaz
+0 minutos 55 segundos0:55
+Gabriela Díaz 0 minutos 55 segundos
+Buenas tardes.
+D
+
+Daniel Antonio Quintana Archila
+0 minutos 56 segundos0:56
+Daniel Antonio Quintana Archila 0 minutos 56 segundos
+Gabriela, muy mucho gusto, buena tarde, vamos a a continuar, entonces, por favor, con la parte que la la semana anterior estábamos definiendo algunas características de del refuerzo para para poder llevar a cabo ya en las siguientes sesiones el el tema de poder ver metodologías para reforzar.
+Daniel Antonio Quintana Archila 1 minuto 16 segundos
+Entonces veíamos el el tema de de los materiales YY las características y algunas propiedades básicas que deberían de tener nuestros materiales para poder llevar a cabo el proceso de de refuerzo estructural.
+P
+
+Perez Martinez Wilmer Ezequiel
+1 minuto 31 segundos1:31
+Perez Martinez Wilmer Ezequiel 1 minuto 31 segundos
+Dije, dije, disculpe con una molestia, no sé si me podría matricular en en en Moodle.
+D
+
+Daniel Antonio Quintana Archila
+1 minuto 32 segundos1:32
+Daniel Antonio Quintana Archila 1 minuto 32 segundos
+Y entonces, dígame.
+Daniel Antonio Quintana Archila 1 hora 53 minutos 40 segundos
+El concreto alcanzó su rigidez, que es el caso que tenemos de las estructuras existentes entonces, se induce tensión para que entonces se genere la contraflecha de forma automática. Digamos que es lo que tenemos por acá, digamos, tenemos la viga.
+Daniel Antonio Quintana Archila 1 hora 53 minutos 57 segundos
+Y entonces se hace todo el proceso de reforzamiento, se colocan unos cables y dices, los cables deben de estar sujetos de tal manera que no se vayan a zafar, entonces se anclan al a todo el sistema que se tiene de refuerzo, se van a anclar los cables.
+Daniel Antonio Quintana Archila 1 hora 54 minutos 16 segundos
+Y luego se va a introducir una atención, entonces, cuando los cables empiecen a querer jalar el refuerzo, si hay que garantizar que este refuerzo no se va a deformar, ni no se va a zafar, entonces cuando estos cables traten de jalar todo este refuerzo lo que van a hacer es que van a empezar si la viga estaba deformada hacia acá, entonces la van a empezar a regresar, entonces nuestra viga se va a deformar con una flecha contraria y eso es entonces son.
+Daniel Antonio Quintana Archila 1 hora 54 minutos 40 segundos
+Tema de ostentado que nos podría entonces ayudar a ese refuerzo que dijimos si no hay forma de que cuando aumentamos la rigidez, nuestros elementos pueden dañarse, nuestros entrepisos pueden sufrir algún tipo de daño. Podría ser una metodología, una forma de poder llevar a cabo el.
+Daniel Antonio Quintana Archila 1 hora 55 minutos 2 segundos
+Proceso de reforzamiento, dijimos, si no se puede reforzar.
+Daniel Antonio Quintana Archila 1 hora 55 minutos 8 segundos
+Bajo esa condición, entonces hay que reforzar.
+Daniel Antonio Quintana Archila 1 hora 55 minutos 16 segundos
+Reforzando la viga principal. O dijimos agregando algunas vigas extras que pueden ser vigas principales o que pueden ser vigas secundarias en el caso que vemos acá tenemos algunas vigas secundarias porque están cargando sobre la viga, pero entonces también tenemos que tener en cuenta que hay que reforzar.
+Daniel Antonio Quintana Archila 1 hora 55 minutos 36 segundos
+La viga principal.
+Daniel Antonio Quintana Archila 1 hora 55 minutos 40 segundos
+Y entonces esa viga principal dice, muchas veces resulta más práctico o y más conveniente por el tema de tiempo y el tema de al final, cuando se pone la balanza el tema del tiempo y los costos, dice, en lugar de hacer un reforzamiento de la viga principal que no, no tenía en primer lugar, no tenía probablemente ningún problema.
+Daniel Antonio Quintana Archila 1 hora 56 minutos 2 segundos
+Pero como lo vamos a cargar más con este tipo de vigas, entonces muchas veces te coloca para hacer un poco más deficiente.
+Daniel Antonio Quintana Archila 1 hora 56 minutos 10 segundos
+Algunas fibras de carbono si que es el caso que está acá se colocan algunas fibras de carbono y eso lo que va a hacer es hacer que nuestro sistema sea eficiente y que sea un poco más rápido y que entonces a la hora de poner en la balanza tengamos una baja en el tema de los costos.
+Daniel Antonio Quintana Archila 1 hora 56 minutos 28 segundos
+Había una parte que definía.
+Daniel Antonio Quintana Archila 1 hora 56 minutos 31 segundos
+¿Qué es lo que queríamos nosotros, alcanzar un?
+Daniel Antonio Quintana Archila 1 hora 56 minutos 35 segundos
+Esas vigas de.
+Daniel Antonio Quintana Archila 1 hora 56 minutos 38 segundos
+Es muy probable, dijimos.
+Daniel Antonio Quintana Archila 1 hora 56 minutos 40 segundos
+Es muy probable que el tema de las cargas gravitacionales la la sobre la carga muerta, digamos nosotros la carga muerta de los elementos, ya casi que no la vamos a poder controlar.
+Daniel Antonio Quintana Archila 1 hora 56 minutos 54 segundos
+Entonces la viga o la losa ya tienen cierta deformación por carga muerta. Sí recordémonos que los elementos se deforman automáticamente, que nosotros que estamos en el encofrado tiene una deformación por carga muerta.
+Daniel Antonio Quintana Archila 1 hora 57 minutos 8 segundos
+Y por eso es que siempre a la hora de hacer un análisis estructural hay unos factores de reducción de inercia, dependiendo el elemento que tengamos YY por eso es punto 35 de la inercia efectiva en vigas punto 70 en columnas principalmente la viga, porque la tenemos siempre cargada sobre.
+Daniel Antonio Quintana Archila 1 hora 57 minutos 28 segundos
+Todo el encofrado entonces no sufre ninguna deformación, pero al momento de quitar el encofrado por el propio peso de los materiales va a sufrir una pequeña deformación que nosotros probablemente no la veamos, pero que internamente ya existen micro grietas y entonces están dañando la inercia efectiva de la viga.
+Daniel Antonio Quintana Archila 1 hora 57 minutos 48 segundos
+¿Entonces, esa carga muerta?
+Daniel Antonio Quintana Archila 1 hora 57 minutos 51 segundos
+Ya no podemos considerarla nosotros a la hora de hacer un tipo de reforzamiento. Eso es lo que decían las las diapositivas anteriores, la carga muerta ya es parte de la estructura existente.
+Daniel Antonio Quintana Archila 1 hora 58 minutos 4 segundos
+Pero decía una parte de ahí, vamos a ver qué decía. Descargamos.
+Daniel Antonio Quintana Archila 1 hora 58 minutos 12 segundos
+Si podemos descargar la estructura.
+Daniel Antonio Quintana Archila 1 hora 58 minutos 16 segundos
+Y dice, claro que podemos nosotros venir la carga muerta ya no la controlamos. El tema de las masas por carga muerta ya no la controlamos, pero podemos quitar toda la carga viva que esté dentro de la estructura. Ya tenemos este control sobre la carga viva, inclusive podríamos tener probablemente cierto control en descargar las sobrecargas muertas. Sí.
+Daniel Antonio Quintana Archila 1 hora 58 minutos 39 segundos
+Podríamos quitar pisos, podríamos quitar algunas instalaciones y de esa manera, entonces logramos que nuestra estructura regrese a la deformación propia de la estructura, cuando ya tenemos esa deformación propia de la estructura, entonces hacemos el montado.
+Daniel Antonio Quintana Archila 1 hora 58 minutos 58 segundos
+De las vigas de.
+Daniel Antonio Quintana Archila 1 hora 59 minutos 3 segundos
+Estas vigas de refuerzo las vamos a colocar sobre o digamos.
+Daniel Antonio Quintana Archila 1 hora 59 minutos 9 segundos
+Aquí, en este caso es de abajo digamos, pero entonces decimos la vamos a montar sobre la estructura existente y esa estructura ya está deformada. Quiere decir que estas vigas en ningún momento van a ayudar a la estructura a cargar su propio peso porque la estructura ya está deformada y nosotros estamos colocando esto sobre la estructura ya deformada.
+Daniel Antonio Quintana Archila 1 hora 59 minutos 32 segundos
+Pero lo que sí van a hacer es que cuando regresemos las sobrecargas a la estructura, que generan una deformación extra y aparte llegue toda la carga viva a la estructura, que generan otra deformación. ¿Entonces, estos elementos de refuerzo van a tomar esas cargas?
+Daniel Antonio Quintana Archila 1 hora 59 minutos 51 segundos
+Extras de la estructura y ahí sí van a trabajar, entonces van a evitar las deformaciones excesivas sobre los entrepisos, es decir, ir considerando ese comportamiento o realmente que hacen o que no hacen, dijimos, si quisiéramos que estas vigas extras que estamos metiendo.
+Daniel Antonio Quintana Archila 2 horas 11 segundos
+Ayuden a soportar el propio peso.
+Daniel Antonio Quintana Archila 2 horas 16 segundos
+De la vi del sobre del Entrepiso. Lo que deberíamos de hacer entonces es tratar de levantar.
+Daniel Antonio Quintana Archila 2 horas 24 segundos
+Esta losa.
+Daniel Antonio Quintana Archila 2 horas 26 segundos
+Colocar la viga sin ningún tipo de deformación.
+Daniel Antonio Quintana Archila 2 horas 31 segundos
+Principalmente a contra flecha, entonces, cuando ya caiga el peso de la losa, esta viga va a ayudar a soportar ese propio peso de la losa.
+Daniel Antonio Quintana Archila 2 horas 44 segundos
+Aquí teníamos esa parte que decíamos de la fibra de carbono y dice, siempre hay que tener en cuenta una parte.
+Daniel Antonio Quintana Archila 2 horas 54 segundos
+Y la.
+Daniel Antonio Quintana Archila 2 horas 57 segundos
+Estructura existente no puede llegar de forma directa a la estructura nueva.
+Daniel Antonio Quintana Archila 2 horas 1 minuto 5 segundos
+¿Qué necesitamos entonces? Colocar un material de interface, dice, acá se logra definir que hay un material de interface, digamos que hay un material que va a ser el encargado de interactuar entre el material viejo y el material nuevo.
+Daniel Antonio Quintana Archila 2 horas 1 minuto 26 segundos
+Regularmente se puede hacer con.
+Daniel Antonio Quintana Archila 2 horas 1 minuto 30 segundos
+Algunos epóxicos se puede hacer con algún grau, con algunas mezclas o una mezcla entre grau y o morteros y epóxicos, digamos, pero siempre, siempre tiene que existir ese material de interface.
+Daniel Antonio Quintana Archila 2 horas 1 minuto 50 segundos
+Es decir, para evitar el entramado de acero en el refuerzo de las vigas, ya definimos entonces que se podría colocar esas tiras de fibra de carbono y aportan entonces casi que el mismo comportamiento en esa viga principal que no necesitaba reforzamiento al.
+Daniel Antonio Quintana Archila 2 horas 2 minutos 8 segundos
+Inicio.
+Daniel Antonio Quintana Archila 2 horas 2 minutos 11 segundos
+¿Dijimos como al final se puede reforzar sobre las vigas existentes, entonces vemos acá que se colocó una viga de refuerzo de acero, que esa viga de refuerzo, entonces qué va a ser? Va a tener la capacidad, ya dijimos de trabajar cuando lleguen las sobrecargas a la estructura, que no van a trabajar con la carga.
+Daniel Antonio Quintana Archila 2 horas 2 minutos 32 segundos
+Propia de la estructura, sino que van a llegar como una sobrecarga y entonces existe de nuevo ese material que va a unir la estructura existente. Sí, ese material de interface con la estructura nueva. Entonces tener el cuidado entonces, del reforzamiento de los puntos en los que se va a anclar la nueva estructura que se ve por acá, esa viga de acero.
+Daniel Antonio Quintana Archila 2 horas 2 minutos 54 segundos
+Colocada sobre el sistema original.
+Daniel Antonio Quintana Archila 2 horas 3 minutos 3 segundos
+Entonces ir definiendo las diferentes metodologías de refuerzo.
+Daniel Antonio Quintana Archila 2 horas 3 minutos 9 segundos
+Reforzar en las partes que van a tomar más rigidez y reforzar sobre nuestra columna. También entonces se van definiendo algunos esquemas, pero principalmente sobre el el. El hecho de definir en en primer lugar, que tenemos elementos que ya no van a que no van a trabajar.
+Daniel Antonio Quintana Archila 2 horas 3 minutos 31 segundos
+Para definir la carga muerta porque definíamos la estructura original, soporta su propia carga. Para eso fue diseñada y nosotros vamos a ir y reforzar para todas las fuerzas cargas que sean ajenas a la propia estructura, sobrecargas, cargas, vivas, en este caso de que estamos definiendo para las vigas o los entrepisos.
+Daniel Antonio Quintana Archila 2 horas 3 minutos 51 segundos
+Como una carga gravitacional.
+Daniel Antonio Quintana Archila 2 horas 3 minutos 56 segundos
+Y entonces los entrepisos se pueden reforzar. Sí se pueden reforzar, pero dijimos, el reforzamiento de un entrepiso.
+Daniel Antonio Quintana Archila 2 horas 4 minutos 4 segundos
+Como el trabajo es demasiada, demasiado grande, digamos, lleva un trabajo muy complejo, hicimos el refuerzo de los entrepisos, es bastante costoso, pero eso no quiere decir que no se puede hacer. Solo. Hay que tener en cuenta entonces que lleva mucho tiempo.
+Daniel Antonio Quintana Archila 2 horas 4 minutos 24 segundos
+Que iba mucho detallado y que es entonces muy costoso entonces solo para considerar esa parte a la hora de poder hacer reforzamiento, y dijimos, hay que reforzar sobre la parte de tensión positiva, o sea, sobre la cara de abajo, de la losa, porque como se está deformando positivamente, quiere decir que la cara de abajo es la que tiene flexión.
+Daniel Antonio Quintana Archila 2 horas 4 minutos 46 segundos
+Entonces, ahí es donde aparecen las grietas, la parte de arriba tiene compresión, entonces está trabajando con un comportamiento correcto para el concreto, pero no en la cara de abajo.
+Daniel Antonio Quintana Archila 2 horas 4 minutos 57 segundos
+Entonces también de la misma manera podría reforzarse con esas fibras.
